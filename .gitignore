@@ -1,0 +1,7 @@
+__pycache__/
+.env
+media/
+animation_*.py
+generated_animation.py
+*.mp4
+.DS_Store
