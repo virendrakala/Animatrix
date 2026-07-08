@@ -1,7 +1,6 @@
-__pycache__/
 .env
+__pycache__/
+*.pyc
 media/
+animatrix.db
 animation_*.py
-generated_animation.py
-*.mp4
-.DS_Store
